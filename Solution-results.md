@@ -1,0 +1,12 @@
+### RigidJudge ###
+- 0 Queue
+- 1 Accept
+- 2 Wrong_Answer
+- 3 Time_Limit_Exceeded
+- 4 Memory_Limit_Exceeded
+- 5 Presentation_Error
+- 6 Runtime_Error
+- 7 Compile_Error
+- 8 Output_Limit_Exceeded
+- 9 Network_Error
+- 10 Judge_Error
